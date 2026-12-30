@@ -1592,6 +1592,28 @@ Locks the .ogg file in audo/bgm for assignment in the Jukebox. Provide the name 
 * setNotAParticipant event\_id state
 
 Sets the specified event's notAPartcipant flag. state 1 for is not a participant, state 0 for is a participant. When enabled the unit will not be selectable to take actions, not count towards remaining units with actions, and enemies will not target them. Automatically cleared at the end of stage. Only applies to Actor units.	
+
+* clearMechWhiteList
+
+Clears the white list for mech deploys. Done automatically at stage start.
+
+* whiteListDeployMech mech\_id
+
+White lists the mech with the specified id. Note that as long as no mechs are white listed, all mechs are allowed. Also note that this does not remove other valid for deployment requirements.
+
+* clearMechBlackList
+
+Clear the black list for mech deploys. Done automatically at stage start.
+
+* blackListDeployMech
+
+Black list the mech with the specified id.
+
+* blackListAllDeployedMechs
+
+Add all mechs that have been deployed during this stage to the blacklist. Use this if you want to manual deploy a second time without deploying the same units twice, and without reusing deploy events. Also includes mechs that were deployed and shotdown during the stage.
+
+
 	
 ## External Plugin commands	
 
