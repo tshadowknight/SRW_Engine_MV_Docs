@@ -1572,46 +1572,46 @@ Also note that only one reticle can be shown at a time.
 Play the sound effect with the specified name, volume, pitch and pan
 
 * playBGM name volume(optional) pitch(optional) pan(optional)
-Play the bgm with the specified name, volume, pitch and pan
+	Play the bgm with the specified name, volume, pitch and pan
 
 * tintScreen r,g,b duration wait
-Set the screen tint to the color specified by the rgb values(0-255) over the specified duration. If wait is provided (as string wait) the script will to progress until the tint animation has completed.
+	Set the screen tint to the color specified by the rgb values(0-255) over the specified duration. If wait is provided (as string wait) 	the script will to progress until the tint animation has completed.
 	
 * unlockBGM ogg\_name
-Unlocks the .ogg file in audo/bgm for assignment in the BGM menu. Provide the name of the file without the .ogg extension.
+	Unlocks the .ogg file in audo/bgm for assignment in the BGM menu. Provide the name of the file without the .ogg extension.
 
 * lockBGM ogg\_name
-Locks the .ogg file in audo/bgm for assignment in the BGM menu. Provide the name of the file without the .ogg extension.
+	Locks the .ogg file in audo/bgm for assignment in the BGM menu. Provide the name of the file without the .ogg extension.
 
 * unlockJukeboxSong  ogg\_name
-Unlocks the .ogg file in audo/bgm for assignment in the Jukebox. Provide the name of the file without the .ogg extension.
+	Unlocks the .ogg file in audo/bgm for assignment in the Jukebox. Provide the name of the file without the .ogg extension.
 
 * lockJukeboxSong  ogg\_name
-Locks the .ogg file in audo/bgm for assignment in the Jukebox. Provide the name of the file without the .ogg extension.
+	Locks the .ogg file in audo/bgm for assignment in the Jukebox. Provide the name of the file without the .ogg extension.
 	
 * setNotAParticipant event\_id state
 
-Sets the specified event's notAPartcipant flag. state 1 for is not a participant, state 0 for is a participant. When enabled the unit will not be selectable to take actions, not count towards remaining units with actions, and enemies will not target them. Automatically cleared at the end of stage. Only applies to Actor units.	
+	Sets the specified event's notAPartcipant flag. state 1 for is not a participant, state 0 for is a participant. When enabled the unit will not be selectable to take actions, not count towards remaining units with actions, and enemies will not target them. Automatically cleared at the end of stage. Only applies to Actor units.	
 
 * clearMechWhiteList
 
-Clears the white list for mech deploys. Done automatically at stage start.
+	Clears the white list for mech deploys. Done automatically at stage start.
 
 * whiteListDeployMech mech\_id
 
-White lists the mech with the specified id. Note that as long as no mechs are white listed, all mechs are allowed. Also note that this does not remove other valid for deployment requirements.
+	White lists the mech with the specified id. Note that as long as no mechs are white listed, all mechs are allowed. Also note that this does not remove other valid for deployment requirements.
 
 * clearMechBlackList
 
-Clear the black list for mech deploys. Done automatically at stage start.
+	Clear the black list for mech deploys. Done automatically at stage start.
 
 * blackListDeployMech
 
-Black list the mech with the specified id.
+	Black list the mech with the specified id.
 
 * blackListAllDeployedMechs
 
-Add all mechs that have been deployed during this stag
+	Add all mechs that have been deployed during this stage to the blacklist. Use this if you want to manual deploy a second time without deploying the same units twice, and without reusing deploy events. Also includes mechs that were deployed and shotdown during the stage.
 
 
 	
